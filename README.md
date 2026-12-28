@@ -8,7 +8,7 @@
 
 ## 一、直接使用
 
-`dist/` 中有两个 dylib，按注入目标选择：
+`dist/` 中有两个 dylib，按注入目标选择；也可以直接从 [Releases](https://github.com/CosmkZ/Il2CppResolver-iOS/releases/tag/v1.0.0) 下载预编译产物：
 
 | 文件 | 平台 / 架构 | 最低系统 | 用途 | SHA-256 |
 |------|-------------|----------|------|---------|

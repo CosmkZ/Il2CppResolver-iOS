@@ -1,0 +1,28 @@
+# macOS
+.DS_Store
+
+# Xcode / build outputs
+build/
+DerivedData/
+*.dSYM/
+*.o
+
+# Theos
+.theos/
+packages/
+obj/
+
+# Host mock test artifacts
+Tests/host_mock/out/
+Tests/host_mock/home/
+Tests/host_mock/run.log
+Tests/host_mock/gen_main
+Tests/host_mock/lookup_test
+Tests/host_mock/header_test
+Tests/host_mock/*.o
+__pycache__/
+*.pyc
+
+# Runtime-generated SDK dumps (large game data, not source)
+dist/Il2CppSDK/
+dist/CF_Il2CppSDK.zip

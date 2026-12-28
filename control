@@ -1,0 +1,9 @@
+Package: com.asura.il2cppdumper
+Name: Il2CppResolver SDK Dumper
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Description: Runtime IL2CPP SDK dumper (dump.cs / script.json / il2cpp.h / StaticClasses.h / TypeInfos.h)
+Maintainer: Asura
+Author: Asura
+Section: Tweaks
+Depends: mobilesubstrate

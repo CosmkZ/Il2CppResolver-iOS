@@ -1,0 +1,655 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		026FEB9F137E3E38162A7153 /* Resolver.h in Headers */ = {isa = PBXBuildFile; fileRef = DD93DC8FBE9A9E0A5FB970A1 /* Resolver.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		02D1C79AF1F33837F0F6F2A7 /* Object.h in Headers */ = {isa = PBXBuildFile; fileRef = A40189E2298535E19DD489EB /* Object.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		02F2E37CA134DA73DF131792 /* Il2CppConstants.h in Headers */ = {isa = PBXBuildFile; fileRef = 9C6D9F00BA468A8EE48C0FF4 /* Il2CppConstants.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		088F06F5FE245E288803DDEB /* Resolver.mm in Sources */ = {isa = PBXBuildFile; fileRef = 79A1A1C8615F712E3FF92583 /* Resolver.mm */; };
+		08E7D55AF45A834B9870145D /* Helpers.h in Headers */ = {isa = PBXBuildFile; fileRef = C54CB55D0961A6BBAEB52730 /* Helpers.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		0AE92AFCACE6C53153A392C7 /* Class.mm in Sources */ = {isa = PBXBuildFile; fileRef = 282C7E4642825D9B0BE4332D /* Class.mm */; };
+		11733A4D6932FE9BA60EE643 /* DumpTypeInfo.h in Headers */ = {isa = PBXBuildFile; fileRef = A89C760957736A118B03E5D1 /* DumpTypeInfo.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		15C45B9DA55E51C4D5F8D8CD /* Quaternion.h in Headers */ = {isa = PBXBuildFile; fileRef = 21C0C0A9921556EA6FB05E2A /* Quaternion.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		18369AC40AA9CA2897481415 /* Class.h in Headers */ = {isa = PBXBuildFile; fileRef = C3DAD7A8DBD634F6293EBDB8 /* Class.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		2BB44B29491533611AFD094E /* Logger.hpp in Headers */ = {isa = PBXBuildFile; fileRef = A9897A33BAE031D3FAF7D8D1 /* Logger.hpp */; settings = {ATTRIBUTES = (Public, ); }; };
+		2E0B5A4C027C9CDC4B770519 /* SdkApi.h in Headers */ = {isa = PBXBuildFile; fileRef = BC2CD1649F73B51274B43059 /* SdkApi.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		2F87231F9CF9AAD2F057BAC0 /* ResolveCall.h in Headers */ = {isa = PBXBuildFile; fileRef = 575A113AD4DF3CE14E6760F4 /* ResolveCall.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		31661FCF4A406CD9BAA11966 /* Math.mm in Sources */ = {isa = PBXBuildFile; fileRef = 335A54B3A5B9A43F31257678 /* Math.mm */; };
+		3314CD324506D03E3CEC82EB /* Component.mm in Sources */ = {isa = PBXBuildFile; fileRef = 378D615B17B01108C02F1E28 /* Component.mm */; };
+		3C862E26A60834D41FEB1AD5 /* Defines.h in Headers */ = {isa = PBXBuildFile; fileRef = E6667D1084AF67B61004DDD3 /* Defines.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3F4283C482728E32C0C40F2D /* Il2CppString.h in Headers */ = {isa = PBXBuildFile; fileRef = B120424C4D1F4F6B0EAF3DA9 /* Il2CppString.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		4975A31FF5E403C63F890A39 /* Camera.mm in Sources */ = {isa = PBXBuildFile; fileRef = AA075429233685B9FDE44137 /* Camera.mm */; };
+		4E78F75AD3BA4E8DA2A23784 /* Speck.h in Headers */ = {isa = PBXBuildFile; fileRef = 50D32AB86B98252EE8D48CA1 /* Speck.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		4EDF6D7404D4A16D11FD61D0 /* Core.h in Headers */ = {isa = PBXBuildFile; fileRef = F3A57532508E92AB4675420C /* Core.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		550DC0335F3A9584679EE565 /* DumpSDK.h in Headers */ = {isa = PBXBuildFile; fileRef = 5D8863EFFD74EE1E6A3D4FF8 /* DumpSDK.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		62B66E07455297814D1C0772 /* Vector3.h in Headers */ = {isa = PBXBuildFile; fileRef = CF839DB18BFDEE1192557B0E /* Vector3.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		62EDC4CBDC94C6289F85A6DD /* Memory.h in Headers */ = {isa = PBXBuildFile; fileRef = 01A69335E8332FDF96E937FD /* Memory.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		64E8BE120A13B64937F484CA /* VMTHook.h in Headers */ = {isa = PBXBuildFile; fileRef = 5B5329C950A712342F2C8487 /* VMTHook.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		71C3FCBE08C661BF2BFDCE87 /* StringUtils.h in Headers */ = {isa = PBXBuildFile; fileRef = ABC13DFBE1BE9E42DDBBEDCD /* StringUtils.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		75B4F455B52820881E22F416 /* StaticClasses.h in Headers */ = {isa = PBXBuildFile; fileRef = C807221CEF3497474165EA36 /* StaticClasses.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		7AF7EBE84040FC2F4E1BBF7C /* Macros.h in Headers */ = {isa = PBXBuildFile; fileRef = BDA229A92F045ABC5183EE84 /* Macros.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		7E89DFB9F857AB4BE3C8D8BE /* Globals.h in Headers */ = {isa = PBXBuildFile; fileRef = 20EBD901E96A5121D0E4F6EB /* Globals.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		88235DE35EAD945FEAD71EB5 /* cpp20.h in Headers */ = {isa = PBXBuildFile; fileRef = 4FF3F926E4B2D340409B3668 /* cpp20.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		89AC02DBC910DCDA76422302 /* utf8.h in Headers */ = {isa = PBXBuildFile; fileRef = 965FA60592B1B2CA84EDA6DA /* utf8.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		8A7F070F05332FAF9163FA22 /* GameObject.mm in Sources */ = {isa = PBXBuildFile; fileRef = 6F65C5617903F90252016FCE /* GameObject.mm */; };
+		8D03DE7BEF6DE6377A94B43F /* Component.h in Headers */ = {isa = PBXBuildFile; fileRef = DA00F8D39D7C162E2C883D84 /* Component.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		8FB07B9625B61C83F95C4F56 /* unchecked.h in Headers */ = {isa = PBXBuildFile; fileRef = B7B789243BC9F95D1C5F5A2D /* unchecked.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		A12A823C351384978607BE53 /* StringLiteral.h in Headers */ = {isa = PBXBuildFile; fileRef = 824DF161F9281A573FCC1D58 /* StringLiteral.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		A3498C2BCA7355D20A9A2A2E /* GameObject.h in Headers */ = {isa = PBXBuildFile; fileRef = E0E30D3EF2F90A61326BC6D2 /* GameObject.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		A7835BA672511F2703FBEAFB /* Il2Cpp.h in Headers */ = {isa = PBXBuildFile; fileRef = 7F6ABD468A90DB8C437C60FC /* Il2Cpp.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		ABC315CA5F0C16B784D13ECA /* core.h in Headers */ = {isa = PBXBuildFile; fileRef = 569FEB53D180BFB86F4089A6 /* core.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		AEA6E7F98085C076008D1027 /* Helper.h in Headers */ = {isa = PBXBuildFile; fileRef = AB4E6102FFC76934C7199139 /* Helper.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		B00144FDFFCEAA1256E42663 /* Image.h in Headers */ = {isa = PBXBuildFile; fileRef = A7F8F5607EB97F99206F85A2 /* Image.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		B246E875A661F10C9C9D1B5C /* cpp11.h in Headers */ = {isa = PBXBuildFile; fileRef = 6DF6881626868F0C137F4F97 /* cpp11.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		B402FC51AE8F306F93047634 /* Transform.mm in Sources */ = {isa = PBXBuildFile; fileRef = 59440DDB8A47AE9477D6AF8E /* Transform.mm */; };
+		B895CADF438D783C19A35622 /* Il2CppDictionary.h in Headers */ = {isa = PBXBuildFile; fileRef = A0F9FE53B52A9B5E4BBAFFAF /* Il2CppDictionary.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		BBE3D2A8057B67DF14F2D342 /* Math.hpp in Headers */ = {isa = PBXBuildFile; fileRef = 61006AA0DB1A49E00C5BDCEB /* Math.hpp */; settings = {ATTRIBUTES = (Public, ); }; };
+		C3ECD641DC15676F3D3605B5 /* Transform.h in Headers */ = {isa = PBXBuildFile; fileRef = 82E66585C2A2D4718D363884 /* Transform.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		C8FDD04F6AB7F23730ED82E6 /* Loader.mm in Sources */ = {isa = PBXBuildFile; fileRef = C4BC568093F006F47445E5F8 /* Loader.mm */; };
+		CCBB1B29B95E3BB4FA1C5A0F /* DumpUnityClass.h in Headers */ = {isa = PBXBuildFile; fileRef = C7B8EB57B1CB0438D521F5E9 /* DumpUnityClass.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		D0B8845149DFBD38A12FD19F /* Domain.h in Headers */ = {isa = PBXBuildFile; fileRef = 3D19A0AE1C213B3553564C4C /* Domain.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		D1B1AAA33DCC3E24C06281FA /* Camera.h in Headers */ = {isa = PBXBuildFile; fileRef = D2AB075750AAC805529FDE50 /* Camera.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		DD71338B915429BEB9312E6C /* Object.mm in Sources */ = {isa = PBXBuildFile; fileRef = 01E406B9140CF300969A8632 /* Object.mm */; };
+		DD9BCC8FD32A0E5F9B3F7A66 /* DumpSDK.mm in Sources */ = {isa = PBXBuildFile; fileRef = C59E062C93239510E6E12DE9 /* DumpSDK.mm */; };
+		E66509C6C4CB63933490A856 /* Vector2.h in Headers */ = {isa = PBXBuildFile; fileRef = E0DB125189F83274D69F80BC /* Vector2.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		EDA0906ED3A9A6BBA277A1F5 /* Engine.h in Headers */ = {isa = PBXBuildFile; fileRef = D46E0589C45AE7CE70B850D5 /* Engine.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		F6BB41C536A8798A3D651034 /* checked.h in Headers */ = {isa = PBXBuildFile; fileRef = 7015806FDF619A816B84A350 /* checked.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		FC41027201CC5E4555849653 /* Il2CppArray.h in Headers */ = {isa = PBXBuildFile; fileRef = 7A385004F25B537F660C127E /* Il2CppArray.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		FD8B6098A68E64B0EA0780E7 /* cpp17.h in Headers */ = {isa = PBXBuildFile; fileRef = 722644A0FCEBBF78BCACEFDA /* cpp17.h */; settings = {ATTRIBUTES = (Public, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		01A69335E8332FDF96E937FD /* Memory.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Memory.h; sourceTree = "<group>"; };
+		01E406B9140CF300969A8632 /* Object.mm */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.objcpp; path = Object.mm; sourceTree = "<group>"; };
+		20EBD901E96A5121D0E4F6EB /* Globals.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Globals.h; sourceTree = "<group>"; };
+		21C0C0A9921556EA6FB05E2A /* Quaternion.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Quaternion.h; sourceTree = "<group>"; };
+		282C7E4642825D9B0BE4332D /* Class.mm */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.objcpp; path = Class.mm; sourceTree = "<group>"; };
+		335A54B3A5B9A43F31257678 /* Math.mm */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.objcpp; path = Math.mm; sourceTree = "<group>"; };
+		378D615B17B01108C02F1E28 /* Component.mm */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.objcpp; path = Component.mm; sourceTree = "<group>"; };
+		3D19A0AE1C213B3553564C4C /* Domain.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Domain.h; sourceTree = "<group>"; };
+		4FF3F926E4B2D340409B3668 /* cpp20.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = cpp20.h; sourceTree = "<group>"; };
+		50D32AB86B98252EE8D48CA1 /* Speck.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Speck.h; sourceTree = "<group>"; };
+		569FEB53D180BFB86F4089A6 /* core.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = core.h; sourceTree = "<group>"; };
+		575A113AD4DF3CE14E6760F4 /* ResolveCall.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = ResolveCall.h; sourceTree = "<group>"; };
+		59440DDB8A47AE9477D6AF8E /* Transform.mm */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.objcpp; path = Transform.mm; sourceTree = "<group>"; };
+		5B5329C950A712342F2C8487 /* VMTHook.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = VMTHook.h; sourceTree = "<group>"; };
+		5D8863EFFD74EE1E6A3D4FF8 /* DumpSDK.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = DumpSDK.h; sourceTree = "<group>"; };
+		61006AA0DB1A49E00C5BDCEB /* Math.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = Math.hpp; sourceTree = "<group>"; };
+		6DF6881626868F0C137F4F97 /* cpp11.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = cpp11.h; sourceTree = "<group>"; };
+		6F65C5617903F90252016FCE /* GameObject.mm */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.objcpp; path = GameObject.mm; sourceTree = "<group>"; };
+		7015806FDF619A816B84A350 /* checked.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = checked.h; sourceTree = "<group>"; };
+		722644A0FCEBBF78BCACEFDA /* cpp17.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = cpp17.h; sourceTree = "<group>"; };
+		79A1A1C8615F712E3FF92583 /* Resolver.mm */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.objcpp; path = Resolver.mm; sourceTree = "<group>"; };
+		7A385004F25B537F660C127E /* Il2CppArray.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Il2CppArray.h; sourceTree = "<group>"; };
+		7F6ABD468A90DB8C437C60FC /* Il2Cpp.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Il2Cpp.h; sourceTree = "<group>"; };
+		824DF161F9281A573FCC1D58 /* StringLiteral.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = StringLiteral.h; sourceTree = "<group>"; };
+		82E66585C2A2D4718D363884 /* Transform.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Transform.h; sourceTree = "<group>"; };
+		965FA60592B1B2CA84EDA6DA /* utf8.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = utf8.h; sourceTree = "<group>"; };
+		9C6D9F00BA468A8EE48C0FF4 /* Il2CppConstants.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Il2CppConstants.h; sourceTree = "<group>"; };
+		A0F9FE53B52A9B5E4BBAFFAF /* Il2CppDictionary.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Il2CppDictionary.h; sourceTree = "<group>"; };
+		A40189E2298535E19DD489EB /* Object.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Object.h; sourceTree = "<group>"; };
+		A7F8F5607EB97F99206F85A2 /* Image.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Image.h; sourceTree = "<group>"; };
+		A89C760957736A118B03E5D1 /* DumpTypeInfo.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = DumpTypeInfo.h; sourceTree = "<group>"; };
+		A9897A33BAE031D3FAF7D8D1 /* Logger.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = Logger.hpp; sourceTree = "<group>"; };
+		AA075429233685B9FDE44137 /* Camera.mm */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.objcpp; path = Camera.mm; sourceTree = "<group>"; };
+		AB4E6102FFC76934C7199139 /* Helper.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Helper.h; sourceTree = "<group>"; };
+		ABC13DFBE1BE9E42DDBBEDCD /* StringUtils.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = StringUtils.h; sourceTree = "<group>"; };
+		B120424C4D1F4F6B0EAF3DA9 /* Il2CppString.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Il2CppString.h; sourceTree = "<group>"; };
+		B621EC77A06B5521A1E0F549 /* Il2CppDumper.dylib */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "compiled.mach-o.dylib"; path = Il2CppDumper.dylib; sourceTree = BUILT_PRODUCTS_DIR; };
+		B7B789243BC9F95D1C5F5A2D /* unchecked.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = unchecked.h; sourceTree = "<group>"; };
+		BC2CD1649F73B51274B43059 /* SdkApi.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = SdkApi.h; sourceTree = "<group>"; };
+		BDA229A92F045ABC5183EE84 /* Macros.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Macros.h; sourceTree = "<group>"; };
+		C3DAD7A8DBD634F6293EBDB8 /* Class.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Class.h; sourceTree = "<group>"; };
+		C4BC568093F006F47445E5F8 /* Loader.mm */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.objcpp; path = Loader.mm; sourceTree = "<group>"; };
+		C54CB55D0961A6BBAEB52730 /* Helpers.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Helpers.h; sourceTree = "<group>"; };
+		C59E062C93239510E6E12DE9 /* DumpSDK.mm */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.objcpp; path = DumpSDK.mm; sourceTree = "<group>"; };
+		C7B8EB57B1CB0438D521F5E9 /* DumpUnityClass.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = DumpUnityClass.h; sourceTree = "<group>"; };
+		C807221CEF3497474165EA36 /* StaticClasses.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = StaticClasses.h; sourceTree = "<group>"; };
+		CF839DB18BFDEE1192557B0E /* Vector3.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Vector3.h; sourceTree = "<group>"; };
+		D2AB075750AAC805529FDE50 /* Camera.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Camera.h; sourceTree = "<group>"; };
+		D46E0589C45AE7CE70B850D5 /* Engine.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Engine.h; sourceTree = "<group>"; };
+		DA00F8D39D7C162E2C883D84 /* Component.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Component.h; sourceTree = "<group>"; };
+		DD93DC8FBE9A9E0A5FB970A1 /* Resolver.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Resolver.h; sourceTree = "<group>"; };
+		E0DB125189F83274D69F80BC /* Vector2.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Vector2.h; sourceTree = "<group>"; };
+		E0E30D3EF2F90A61326BC6D2 /* GameObject.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = GameObject.h; sourceTree = "<group>"; };
+		E6667D1084AF67B61004DDD3 /* Defines.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Defines.h; sourceTree = "<group>"; };
+		F3A57532508E92AB4675420C /* Core.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Core.h; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		05FAA99E5D30E610DB67599F = {
+			isa = PBXGroup;
+			children = (
+				E6667D1084AF67B61004DDD3 /* Defines.h */,
+				20EBD901E96A5121D0E4F6EB /* Globals.h */,
+				C4BC568093F006F47445E5F8 /* Loader.mm */,
+				DD93DC8FBE9A9E0A5FB970A1 /* Resolver.h */,
+				79A1A1C8615F712E3FF92583 /* Resolver.mm */,
+				C807221CEF3497474165EA36 /* StaticClasses.h */,
+				DBE3FABB44CAB5DA5CE04672 /* Data */,
+				90C50ED24338B22BE291183E /* Dumping */,
+				EDFF1B05CA6DBE48A9491E0C /* Math */,
+				A4651B79F83D971608CC83C4 /* Runtime */,
+				09A404C7916F6C72D3813C47 /* Unity */,
+				4445931CC3DC45DC09A0A64D /* Utils */,
+				BB1180EBD65E139D8D8D0EE3 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		09A404C7916F6C72D3813C47 /* Unity */ = {
+			isa = PBXGroup;
+			children = (
+				D2AB075750AAC805529FDE50 /* Camera.h */,
+				AA075429233685B9FDE44137 /* Camera.mm */,
+				DA00F8D39D7C162E2C883D84 /* Component.h */,
+				378D615B17B01108C02F1E28 /* Component.mm */,
+				E0E30D3EF2F90A61326BC6D2 /* GameObject.h */,
+				6F65C5617903F90252016FCE /* GameObject.mm */,
+				A40189E2298535E19DD489EB /* Object.h */,
+				01E406B9140CF300969A8632 /* Object.mm */,
+				82E66585C2A2D4718D363884 /* Transform.h */,
+				59440DDB8A47AE9477D6AF8E /* Transform.mm */,
+			);
+			path = Unity;
+			sourceTree = "<group>";
+		};
+		4445931CC3DC45DC09A0A64D /* Utils */ = {
+			isa = PBXGroup;
+			children = (
+				F3A57532508E92AB4675420C /* Core.h */,
+				AB4E6102FFC76934C7199139 /* Helper.h */,
+				A9897A33BAE031D3FAF7D8D1 /* Logger.hpp */,
+				BDA229A92F045ABC5183EE84 /* Macros.h */,
+				01A69335E8332FDF96E937FD /* Memory.h */,
+				50D32AB86B98252EE8D48CA1 /* Speck.h */,
+				824DF161F9281A573FCC1D58 /* StringLiteral.h */,
+				ABC13DFBE1BE9E42DDBBEDCD /* StringUtils.h */,
+				5B5329C950A712342F2C8487 /* VMTHook.h */,
+				E62EECAC0DF4E6E07D488591 /* utf8 */,
+			);
+			path = Utils;
+			sourceTree = "<group>";
+		};
+		90C50ED24338B22BE291183E /* Dumping */ = {
+			isa = PBXGroup;
+			children = (
+				5D8863EFFD74EE1E6A3D4FF8 /* DumpSDK.h */,
+				C59E062C93239510E6E12DE9 /* DumpSDK.mm */,
+				A89C760957736A118B03E5D1 /* DumpTypeInfo.h */,
+				C7B8EB57B1CB0438D521F5E9 /* DumpUnityClass.h */,
+				C54CB55D0961A6BBAEB52730 /* Helpers.h */,
+				9C6D9F00BA468A8EE48C0FF4 /* Il2CppConstants.h */,
+				BC2CD1649F73B51274B43059 /* SdkApi.h */,
+			);
+			path = Dumping;
+			sourceTree = "<group>";
+		};
+		A4651B79F83D971608CC83C4 /* Runtime */ = {
+			isa = PBXGroup;
+			children = (
+				C3DAD7A8DBD634F6293EBDB8 /* Class.h */,
+				282C7E4642825D9B0BE4332D /* Class.mm */,
+				3D19A0AE1C213B3553564C4C /* Domain.h */,
+				A7F8F5607EB97F99206F85A2 /* Image.h */,
+				575A113AD4DF3CE14E6760F4 /* ResolveCall.h */,
+			);
+			path = Runtime;
+			sourceTree = "<group>";
+		};
+		BB1180EBD65E139D8D8D0EE3 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				B621EC77A06B5521A1E0F549 /* Il2CppDumper.dylib */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		DBE3FABB44CAB5DA5CE04672 /* Data */ = {
+			isa = PBXGroup;
+			children = (
+				7F6ABD468A90DB8C437C60FC /* Il2Cpp.h */,
+				7A385004F25B537F660C127E /* Il2CppArray.h */,
+				A0F9FE53B52A9B5E4BBAFFAF /* Il2CppDictionary.h */,
+				B120424C4D1F4F6B0EAF3DA9 /* Il2CppString.h */,
+			);
+			path = Data;
+			sourceTree = "<group>";
+		};
+		E62EECAC0DF4E6E07D488591 /* utf8 */ = {
+			isa = PBXGroup;
+			children = (
+				7015806FDF619A816B84A350 /* checked.h */,
+				569FEB53D180BFB86F4089A6 /* core.h */,
+				6DF6881626868F0C137F4F97 /* cpp11.h */,
+				722644A0FCEBBF78BCACEFDA /* cpp17.h */,
+				4FF3F926E4B2D340409B3668 /* cpp20.h */,
+				B7B789243BC9F95D1C5F5A2D /* unchecked.h */,
+				965FA60592B1B2CA84EDA6DA /* utf8.h */,
+			);
+			path = utf8;
+			sourceTree = "<group>";
+		};
+		EDFF1B05CA6DBE48A9491E0C /* Math */ = {
+			isa = PBXGroup;
+			children = (
+				D46E0589C45AE7CE70B850D5 /* Engine.h */,
+				61006AA0DB1A49E00C5BDCEB /* Math.hpp */,
+				335A54B3A5B9A43F31257678 /* Math.mm */,
+				21C0C0A9921556EA6FB05E2A /* Quaternion.h */,
+				E0DB125189F83274D69F80BC /* Vector2.h */,
+				CF839DB18BFDEE1192557B0E /* Vector3.h */,
+			);
+			path = Math;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXHeadersBuildPhase section */
+		7E46F3DFB81FD426A97E20B0 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D1B1AAA33DCC3E24C06281FA /* Camera.h in Headers */,
+				18369AC40AA9CA2897481415 /* Class.h in Headers */,
+				8D03DE7BEF6DE6377A94B43F /* Component.h in Headers */,
+				4EDF6D7404D4A16D11FD61D0 /* Core.h in Headers */,
+				3C862E26A60834D41FEB1AD5 /* Defines.h in Headers */,
+				D0B8845149DFBD38A12FD19F /* Domain.h in Headers */,
+				550DC0335F3A9584679EE565 /* DumpSDK.h in Headers */,
+				11733A4D6932FE9BA60EE643 /* DumpTypeInfo.h in Headers */,
+				CCBB1B29B95E3BB4FA1C5A0F /* DumpUnityClass.h in Headers */,
+				EDA0906ED3A9A6BBA277A1F5 /* Engine.h in Headers */,
+				A3498C2BCA7355D20A9A2A2E /* GameObject.h in Headers */,
+				7E89DFB9F857AB4BE3C8D8BE /* Globals.h in Headers */,
+				AEA6E7F98085C076008D1027 /* Helper.h in Headers */,
+				08E7D55AF45A834B9870145D /* Helpers.h in Headers */,
+				A7835BA672511F2703FBEAFB /* Il2Cpp.h in Headers */,
+				FC41027201CC5E4555849653 /* Il2CppArray.h in Headers */,
+				02F2E37CA134DA73DF131792 /* Il2CppConstants.h in Headers */,
+				B895CADF438D783C19A35622 /* Il2CppDictionary.h in Headers */,
+				3F4283C482728E32C0C40F2D /* Il2CppString.h in Headers */,
+				B00144FDFFCEAA1256E42663 /* Image.h in Headers */,
+				2BB44B29491533611AFD094E /* Logger.hpp in Headers */,
+				7AF7EBE84040FC2F4E1BBF7C /* Macros.h in Headers */,
+				BBE3D2A8057B67DF14F2D342 /* Math.hpp in Headers */,
+				62EDC4CBDC94C6289F85A6DD /* Memory.h in Headers */,
+				02D1C79AF1F33837F0F6F2A7 /* Object.h in Headers */,
+				15C45B9DA55E51C4D5F8D8CD /* Quaternion.h in Headers */,
+				2F87231F9CF9AAD2F057BAC0 /* ResolveCall.h in Headers */,
+				026FEB9F137E3E38162A7153 /* Resolver.h in Headers */,
+				2E0B5A4C027C9CDC4B770519 /* SdkApi.h in Headers */,
+				4E78F75AD3BA4E8DA2A23784 /* Speck.h in Headers */,
+				75B4F455B52820881E22F416 /* StaticClasses.h in Headers */,
+				A12A823C351384978607BE53 /* StringLiteral.h in Headers */,
+				71C3FCBE08C661BF2BFDCE87 /* StringUtils.h in Headers */,
+				C3ECD641DC15676F3D3605B5 /* Transform.h in Headers */,
+				64E8BE120A13B64937F484CA /* VMTHook.h in Headers */,
+				E66509C6C4CB63933490A856 /* Vector2.h in Headers */,
+				62B66E07455297814D1C0772 /* Vector3.h in Headers */,
+				F6BB41C536A8798A3D651034 /* checked.h in Headers */,
+				ABC315CA5F0C16B784D13ECA /* core.h in Headers */,
+				B246E875A661F10C9C9D1B5C /* cpp11.h in Headers */,
+				FD8B6098A68E64B0EA0780E7 /* cpp17.h in Headers */,
+				88235DE35EAD945FEAD71EB5 /* cpp20.h in Headers */,
+				8FB07B9625B61C83F95C4F56 /* unchecked.h in Headers */,
+				89AC02DBC910DCDA76422302 /* utf8.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXHeadersBuildPhase section */
+
+/* Begin PBXNativeTarget section */
+		2DD163C4586051A64000F9F6 /* Il2CppDumper */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C3A5CAF75771C04C4E9C756D /* Build configuration list for PBXNativeTarget "Il2CppDumper" */;
+			buildPhases = (
+				7E46F3DFB81FD426A97E20B0 /* Headers */,
+				F9F9341CD35798A5F4060CB0 /* Sources */,
+				EB04E90458BEBF2063D74F5B /* Ad-hoc Sign Dylib (codesign -fs-) */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Il2CppDumper;
+			packageProductDependencies = (
+			);
+			productName = Il2CppDumper;
+			productReference = B621EC77A06B5521A1E0F549 /* Il2CppDumper.dylib */;
+			productType = "com.apple.product-type.library.dynamic";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		CCF8064B13E7809396BAD990 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					2DD163C4586051A64000F9F6 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Manual;
+					};
+				};
+			};
+			buildConfigurationList = 8429E8FD22BCEB4DF15516A1 /* Build configuration list for PBXProject "Il2CppDumper" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 05FAA99E5D30E610DB67599F;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = BB1180EBD65E139D8D8D0EE3 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				2DD163C4586051A64000F9F6 /* Il2CppDumper */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		EB04E90458BEBF2063D74F5B /* Ad-hoc Sign Dylib (codesign -fs-) */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+			);
+			name = "Ad-hoc Sign Dylib (codesign -fs-)";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "set -e\nTARGET=\"${TARGET_BUILD_DIR}/${EXECUTABLE_PATH}\"\nif [ -f \"$TARGET\" ]; then\n  /usr/bin/codesign --force --sign - \"$TARGET\"\n  echo \"Ad-hoc signed: $TARGET\"\n  /usr/bin/codesign -dv \"$TARGET\" 2>&1 | sed -n '1,6p'\nfi\n";
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		F9F9341CD35798A5F4060CB0 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4975A31FF5E403C63F890A39 /* Camera.mm in Sources */,
+				0AE92AFCACE6C53153A392C7 /* Class.mm in Sources */,
+				3314CD324506D03E3CEC82EB /* Component.mm in Sources */,
+				DD9BCC8FD32A0E5F9B3F7A66 /* DumpSDK.mm in Sources */,
+				8A7F070F05332FAF9163FA22 /* GameObject.mm in Sources */,
+				C8FDD04F6AB7F23730ED82E6 /* Loader.mm in Sources */,
+				31661FCF4A406CD9BAA11966 /* Math.mm in Sources */,
+				DD71338B915429BEB9312E6C /* Object.mm in Sources */,
+				088F06F5FE245E288803DDEB /* Resolver.mm in Sources */,
+				B402FC51AE8F306F93047634 /* Transform.mm in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		34E8F5E2DD6F2787C95A9AAE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = arm64;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "c++20";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGNING_ALLOWED = NO;
+				CODE_SIGNING_REQUIRED = NO;
+				CODE_SIGN_IDENTITY = "";
+				CODE_SIGN_STYLE = Manual;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DERIVE_MACCATALYST_PRODUCT_BUNDLE_IDENTIFIER = NO;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_BITCODE = NO;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				HEADER_SEARCH_PATHS = (
+					"$(SRCROOT)",
+				);
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				LD_DYLIB_INSTALL_NAME = "@executable_path/Frameworks/Il2CppDumper.dylib";
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = NO;
+				OTHER_CFLAGS = (
+					"-Wno-deprecated-declarations",
+					"-Wno-unused-function",
+					"-Wno-unused-variable",
+					"-Wno-unused-parameter",
+				);
+				OTHER_LDFLAGS = (
+					"-Wl,-no_fixup_chains",
+					"-framework",
+					Foundation,
+					"-framework",
+					UIKit,
+				);
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SUPPORTS_MACCATALYST = YES;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				SYMROOT = "$(PROJECT_DIR)/build";
+				TARGETED_DEVICE_FAMILY = "1,2";
+				USER_HEADER_SEARCH_PATHS = (
+					"$(SRCROOT)",
+				);
+			};
+			name = Release;
+		};
+		8C9DE94C6618B8A6B7F8C87F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = arm64;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "c++20";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGNING_ALLOWED = NO;
+				CODE_SIGNING_REQUIRED = NO;
+				CODE_SIGN_IDENTITY = "";
+				CODE_SIGN_STYLE = Manual;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DERIVE_MACCATALYST_PRODUCT_BUNDLE_IDENTIFIER = NO;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_BITCODE = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				HEADER_SEARCH_PATHS = (
+					"$(SRCROOT)",
+				);
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				LD_DYLIB_INSTALL_NAME = "@executable_path/Frameworks/Il2CppDumper.dylib";
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = NO;
+				OTHER_CFLAGS = (
+					"-Wno-deprecated-declarations",
+					"-Wno-unused-function",
+					"-Wno-unused-variable",
+					"-Wno-unused-parameter",
+				);
+				OTHER_LDFLAGS = (
+					"-Wl,-no_fixup_chains",
+					"-framework",
+					Foundation,
+					"-framework",
+					UIKit,
+				);
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SUPPORTS_MACCATALYST = YES;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				SYMROOT = "$(PROJECT_DIR)/build";
+				TARGETED_DEVICE_FAMILY = "1,2";
+				USER_HEADER_SEARCH_PATHS = (
+					"$(SRCROOT)",
+				);
+			};
+			name = Debug;
+		};
+		DF352B2BFD7998C4D3DE1E37 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				EXECUTABLE_PREFIX = "";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MACH_O_TYPE = mh_dylib;
+				PRODUCT_BUNDLE_IDENTIFIER = com.asura.il2cppdumper;
+				PRODUCT_NAME = Il2CppDumper;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		EEAB6D88FF61A5D4FD0C361E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				EXECUTABLE_PREFIX = "";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MACH_O_TYPE = mh_dylib;
+				PRODUCT_BUNDLE_IDENTIFIER = com.asura.il2cppdumper;
+				PRODUCT_NAME = Il2CppDumper;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		8429E8FD22BCEB4DF15516A1 /* Build configuration list for PBXProject "Il2CppDumper" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8C9DE94C6618B8A6B7F8C87F /* Debug */,
+				34E8F5E2DD6F2787C95A9AAE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		C3A5CAF75771C04C4E9C756D /* Build configuration list for PBXNativeTarget "Il2CppDumper" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EEAB6D88FF61A5D4FD0C361E /* Debug */,
+				DF352B2BFD7998C4D3DE1E37 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = CCF8064B13E7809396BAD990 /* Project object */;
+}

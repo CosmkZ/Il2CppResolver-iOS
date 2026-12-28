@@ -1,0 +1,126 @@
+# XcodeGen spec for the injectable dylib. One target builds both variants:
+#
+#   Mac Catalyst (PlayCover 4.x / Apple Silicon Mac):
+#     xcodebuild -project Il2CppDumper.xcodeproj -scheme Il2CppDumper \
+#       -configuration Release -destination 'platform=macOS,variant=Mac Catalyst' \
+#       -derivedDataPath build/DerivedData build
+#     -> build/Release-maccatalyst/Il2CppDumper.dylib (LC_BUILD_VERSION platform 6)
+#
+#   iOS device (jailbroken / iOS injection):
+#     xcodebuild -project Il2CppDumper.xcodeproj -scheme Il2CppDumper \
+#       -configuration Release -sdk iphoneos -derivedDataPath build/DerivedData build
+#     -> build/Release-iphoneos/Il2CppDumper.dylib (LC_BUILD_VERSION platform 2)
+#
+# Regenerate the project after editing this file:
+#     xcodegen generate
+# Or open Il2CppDumper.xcodeproj in Xcode, select the destination
+# "My Mac (Mac Catalyst)" / "Any iOS Device", and press Product > Build.
+name: Il2CppDumper
+
+options:
+  bundleIdPrefix: com.asura
+  deploymentTarget:
+    iOS: "14.0"
+  createIntermediateGroups: true
+  generateEmptyDirectories: false
+
+settings:
+  base:
+    SDKROOT: iphoneos
+    SUPPORTED_PLATFORMS: "iphoneos iphonesimulator macosx"
+    SUPPORTS_MACCATALYST: YES
+    DERIVE_MACCATALYST_PRODUCT_BUNDLE_IDENTIFIER: NO
+    # Do not compile the dylib as a Mac Catalyst "Mac Idiom" app; keep it a
+    # plain arm64 dylib that PlayTools dlopen()s from Frameworks/UserPlugins.
+    SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD: NO
+    TARGETED_DEVICE_FAMILY: "1,2"
+    ARCHS: arm64
+    ONLY_ACTIVE_ARCH: NO
+    IPHONEOS_DEPLOYMENT_TARGET: "14.0"
+    # Keep build products inside the repo:
+    #   build/Release-maccatalyst/Il2CppDumper.dylib
+    #   build/Release-iphoneos/Il2CppDumper.dylib
+    SYMROOT: "$(PROJECT_DIR)/build"
+    # Xcode 26 refuses "ad hoc" signing for the iphoneos SDK, so let the build
+    # stay unsigned and ad-hoc sign the dylib in a post-build script (same
+    # `codesign -fs-` command PlayCover uses when it injects a dylib). The
+    # same works for the Catalyst variant.
+    CODE_SIGN_STYLE: Manual
+    CODE_SIGN_IDENTITY: ""
+    DEVELOPMENT_TEAM: ""
+    CODE_SIGNING_REQUIRED: NO
+    CODE_SIGNING_ALLOWED: NO
+    ENABLE_USER_SCRIPT_SANDBOXING: NO
+    ENABLE_BITCODE: NO
+    CLANG_ENABLE_MODULES: YES
+    CLANG_CXX_LANGUAGE_STANDARD: "c++20"
+    CLANG_CXX_LIBRARY: "libc++"
+    CLANG_ENABLE_OBJC_ARC: YES
+    GCC_C_LANGUAGE_STANDARD: gnu11
+    HEADER_SEARCH_PATHS:
+      - "$(SRCROOT)"
+    USER_HEADER_SEARCH_PATHS:
+      - "$(SRCROOT)"
+    OTHER_CFLAGS:
+      - "-Wno-deprecated-declarations"
+      - "-Wno-unused-function"
+      - "-Wno-unused-variable"
+      - "-Wno-unused-parameter"
+    # Classic __mod_init_func / LC_DYLD_INFO_ONLY (compatible with iOS 14/15,
+    # not just the newer __init_offsets), system frameworks only.
+    OTHER_LDFLAGS:
+      - "-Wl,-no_fixup_chains"
+      - "-framework"
+      - "Foundation"
+      - "-framework"
+      - "UIKit"
+    LD_DYLIB_INSTALL_NAME: "@executable_path/Frameworks/Il2CppDumper.dylib"
+    DEAD_CODE_STRIPPING: YES
+
+targets:
+  Il2CppDumper:
+    type: library.dynamic
+    platform: iOS
+    deploymentTarget: "14.0"
+    sources:
+      - path: Loader.mm
+      - path: Resolver.mm
+      - path: Resolver.h
+      - path: Globals.h
+      - path: Defines.h
+      - path: StaticClasses.h
+      - path: Dumping
+      - path: Runtime
+      - path: Math
+      - path: Unity
+      - path: Data
+      - path: Utils
+    settings:
+      base:
+        PRODUCT_NAME: Il2CppDumper
+        EXECUTABLE_PREFIX: ""
+        MACH_O_TYPE: mh_dylib
+        PRODUCT_BUNDLE_IDENTIFIER: com.asura.il2cppdumper
+        GENERATE_INFOPLIST_FILE: NO
+        INFOPLIST_FILE: ""
+    postBuildScripts:
+      - name: "Ad-hoc Sign Dylib (codesign -fs-)"
+        basedOnDependencyAnalysis: false
+        script: |
+          set -e
+          TARGET="${TARGET_BUILD_DIR}/${EXECUTABLE_PATH}"
+          if [ -f "$TARGET" ]; then
+            /usr/bin/codesign --force --sign - "$TARGET"
+            echo "Ad-hoc signed: $TARGET"
+            /usr/bin/codesign -dv "$TARGET" 2>&1 | sed -n '1,6p'
+          fi
+
+schemes:
+  Il2CppDumper:
+    build:
+      targets:
+        Il2CppDumper: all
+    run:
+      config: Debug
+    archive:
+      config: Release

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>Filter</key>
+	<dict>
+		<key>Bundles</key>
+		<array>
+			<!-- com.apple.UIKit loads the tweak into every UIKit app; Loader.mm
+			     exits quietly when no IL2CPP runtime is present. Replace with a
+			     specific bundle id (e.g. com.company.game) to target one app. -->
+			<string>com.apple.UIKit</string>
+		</array>
+	</dict>
+</dict>
+</plist>
